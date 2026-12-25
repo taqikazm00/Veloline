@@ -5,7 +5,7 @@ import { photos } from '../data/photos'
 import { usePageMeta } from '../lib/usePageMeta'
 
 export default function LocationsPage() {
-  usePageMeta('Locations', 'Larkfield RCM supports medical practices across the United States, with offices in the USA, Barcelona, and Pakistan.')
+  usePageMeta('Locations', 'Veloline MD supports medical practices across the United States, with offices in the USA, Barcelona, and Pakistan.')
   return (
     <>
       <PageIntro title="Serving practices across the USA" lead="We work with medical practices nationwide, with a head office in the USA and sub-offices in Barcelona and Pakistan." photo={photos.team} />

@@ -11,7 +11,7 @@ type Status = 'idle' | 'sending' | 'sent' | 'mail' | 'error'
 
 export default function ContactPage() {
   const { t } = useLocale()
-  usePageMeta('Contact', 'Talk with Larkfield RCM about coding, billing and denials at your practice.')
+  usePageMeta('Contact', 'Talk with Veloline MD about coding, billing and denials at your practice.')
   const [status, setStatus] = useState<Status>('idle')
   const [params] = useSearchParams()
   const asked = services.find((service) => service.slug === params.get('service'))

@@ -108,7 +108,7 @@ function ChatWidgetContent({ language, t }: { language: Language; t: (text: stri
       {open && (
         <section className="chat-panel" role="dialog" aria-label={`${t('Chat with')} ${site.name}`}>
           <header>
-            <div><strong>{t('Ask Larkfield RCM')}</strong><span>{t('Automated assistant')}</span></div>
+            <div><strong>{t('Ask Veloline MD')}</strong><span>{t('Automated assistant')}</span></div>
             <button type="button" aria-label={t('Close chat')} onClick={close}><X /></button>
           </header>
           <div className="chat-log" ref={log} role="log" aria-live="polite" tabIndex={0}>

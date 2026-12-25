@@ -5,7 +5,7 @@ import { photos } from '../data/photos'
 import { usePageMeta } from '../lib/usePageMeta'
 
 export default function FaqPage() {
-  usePageMeta('Common questions', 'Answers about cost, software, patient information and getting started with Larkfield RCM.')
+  usePageMeta('Common questions', 'Answers about cost, software, patient information and getting started with Veloline MD.')
   return (
     <>
       <PageIntro title="Common questions" lead="What practices usually want to know before they hand over any billing work." photo={photos.handover} />

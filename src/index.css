@@ -1,4 +1,4 @@
-/* Larkfield. Deep clinic green, white paper, and the red ink used to print claim forms. */
+/* Veloline MD. Deep clinic green, white paper, and the red ink used to print claim forms. */
 :root {
   --ink: #0e2f2b;
   --green: #17564c;
@@ -47,9 +47,14 @@ main:focus { outline: none; }
 .site-header { position: fixed; inset: 0 0 auto; z-index: 20; color: #fff; transition: background .3s, color .3s; view-transition-name: header; }
 .site-header.is-solid { background: #fff; color: var(--ink); box-shadow: 0 1px 0 rgb(14 47 43 / .12); }
 .header-row { display: flex; align-items: center; justify-content: space-between; min-height: 84px; }
-.brand { display: inline-flex; align-items: center; text-decoration: none; line-height: 1; }
-.brand-logo { display: block; width: clamp(180px, 22vw, 250px); height: auto; }
-.site-header:not(.is-solid) .brand-logo, .site-footer .brand-logo { filter: grayscale(1) brightness(0) invert(1); }
+.brand { display: inline-flex; align-items: center; border: 0; box-shadow: none; text-decoration: none; line-height: 1; outline: none; }
+.brand:hover, .brand:focus, .brand:focus-visible { border: 0; box-shadow: none; text-decoration: none; outline: none; }
+.brand-logo { display: block; width: 220px; height: auto; }
+.brand-logo-white { display: none; }
+.site-header:not(.is-solid) .brand-logo-dark { display: none; }
+.site-header:not(.is-solid) .brand-logo-white,
+.site-footer .brand-logo-white { display: block; }
+.site-footer .brand-logo-dark { display: none; }
 .main-nav { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 36px); font-weight: 560; }
 .main-nav > a:not(.button) { padding: 12px 0; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 calc(100% - 8px) / 0 2px no-repeat; transition: background-size .3s var(--ease); }
 .main-nav > a:not(.button):hover, .main-nav > a.active { background-size: 100% 2px; }
@@ -300,11 +305,17 @@ main:focus { outline: none; }
 .site-footer a:not(.brand):hover { color: #fff; text-decoration: underline; }
 .footer-top { display: grid; grid-template-columns: 1fr 1.6fr; gap: 32px clamp(32px, 5vw, 80px); align-items: start; }
 .footer-top p { margin-top: 18px; max-width: 30ch; }
-.site-footer address { display: flex; flex-wrap: wrap; gap: 22px clamp(28px, 4vw, 56px); font-style: normal; }
+.site-footer address { display: grid; grid-template-columns: 1.2fr 1fr 1fr; grid-template-areas: "office phone email" "suboffices suboffices suboffices"; gap: 22px clamp(20px, 3vw, 40px); font-style: normal; }
+.site-footer .footer-office { grid-area: office; }
+.site-footer .footer-us-phone { grid-area: phone; }
+.site-footer .footer-email { grid-area: email; }
+.site-footer .footer-suboffices { grid-area: suboffices; }
 .site-footer address > span { display: flex; gap: 12px; }
 .site-footer address svg { flex: none; margin-top: 3px; color: #f0654a; }
 .site-footer address strong { display: block; color: #fff; }
 .site-footer address a { overflow-wrap: anywhere; }
+.site-footer .office-contact { position: relative; display: flex; flex-direction: column; margin-top: 8px; }
+.site-footer .office-contact svg { position: absolute; top: 3px; left: -24px; }
 .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px clamp(24px, 4vw, 64px); margin-top: clamp(40px, 5vw, 64px); }
 .footer-grid nav { display: flex; flex-direction: column; align-items: flex-start; padding-top: 24px; border-top: 1px solid rgb(197 219 210 / .28); }
 .footer-grid nav a { padding: 6px 0; }
@@ -369,7 +380,8 @@ main:focus { outline: none; }
   .footer-top { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 560px) {
-  .brand-logo { width: 168px; }
+  .brand-logo { width: 160px; }
+  .site-footer address { grid-template-columns: 1fr 1fr; grid-template-areas: "office office" "phone email" "suboffices suboffices"; gap: 22px 16px; }
   .inquiry-boxes { grid-template-columns: minmax(0, 1fr); }
   .actions .button { width: 100%; }
 }

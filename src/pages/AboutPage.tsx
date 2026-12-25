@@ -16,7 +16,7 @@ const values = [
 
 export default function AboutPage() {
   const { t } = useLocale()
-  usePageMeta('About', 'Larkfield RCM brings care and clarity to medical coding and revenue cycle work.')
+  usePageMeta('About', 'Veloline MD brings care and clarity to medical coding and revenue cycle work.')
 
   return (
     <>
@@ -27,7 +27,7 @@ export default function AboutPage() {
           <div>
             <h2>{t('Care behind every claim')}</h2>
             <p>{t('Medical billing brings together documentation, coding, payer requirements and follow-up. Every step needs clarity and attention.')}</p>
-            <p>{t('Larkfield RCM provides coding and revenue cycle support that helps practices reduce administrative friction and give their teams more room for patients.')}</p>
+            <p>{t('Veloline MD provides coding and revenue cycle support that helps practices reduce administrative friction and give their teams more room for patients.')}</p>
           </div>
         </div>
       </section>
