@@ -5,11 +5,9 @@ export const site = {
   shortName: 'Veloline MD',
   email: 'info@velolinemd.com',
   phone: '(804) 294-1966',
-  barcelonaPhone: '+34 602 307610',
   hours: '', // for example 'Monday to Friday, 8 am to 5 pm Central'
   address: '8587 Cold Harbor Loop, Manassas, VA 20111-2178',
   location: 'USA',
-  subOffices: ['Barcelona', 'Pakistan'],
   social: {
     LinkedIn: '',
     Facebook: '',

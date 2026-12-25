@@ -2,7 +2,7 @@ import { mapRows } from '../data/locations'
 import { site } from '../data/site'
 import { useLocale } from '../lib/i18n'
 
-/** U.S. tile map showing nationwide coverage and office locations. */
+/** U.S. tile map showing nationwide coverage and the head-office location. */
 export default function StateMap() {
   const { t } = useLocale()
   return (
@@ -19,7 +19,6 @@ export default function StateMap() {
         <p>{t('We work with medical practices across the United States.')}</p>
         <dl>
           <div><dt>{t('Head office')}</dt><dd>{site.location}</dd></div>
-          <div><dt>{t('Sub-offices')}</dt><dd>{site.subOffices.map((office) => <span key={office} className="office-name">{t(office)}</span>)}</dd></div>
         </dl>
       </div>
     </div>

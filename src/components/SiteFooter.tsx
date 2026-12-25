@@ -22,7 +22,6 @@ export default function SiteFooter() {
           <span className="footer-office"><MapPin size={20} aria-hidden="true" /><span><strong>{t('Head office')}</strong>{site.address && <>{site.address}<br /></>}{site.location}</span></span>
           {site.phone && <span className="footer-us-phone"><Phone size={20} aria-hidden="true" /><span><strong>{t('Phone')}</strong><a href={`tel:${site.phone.replace(/[^+\d]/g, '')}`}>{site.phone}</a></span></span>}
           <span className="footer-email"><Mail size={20} aria-hidden="true" /><span><strong>{t('Email')}</strong><a href={`mailto:${site.email}`}>{site.email}</a></span></span>
-          <span className="footer-suboffices"><MapPin size={20} aria-hidden="true" /><span><strong>{t('Sub-offices')}</strong><span className="office-list">{site.subOffices.map((office) => <span key={office}>{t(office)}</span>)}</span>{site.barcelonaPhone && <span className="office-contact"><Phone size={18} aria-hidden="true" /><strong>{t('Barcelona phone')}</strong><a href={`tel:${site.barcelonaPhone.replace(/[^+\d]/g, '')}`}>{site.barcelonaPhone}</a></span>}</span></span>
           {site.hours && <span><Clock size={20} aria-hidden="true" /><span><strong>{t('Hours')}</strong>{site.hours}</span></span>}
         </address>
       </div>

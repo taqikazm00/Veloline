@@ -150,8 +150,6 @@ const spanish: Record<string, string> = {
   'Where we work': 'Dónde trabajamos',
   'We work with medical practices across the United States.': 'Trabajamos con consultorios médicos de todo Estados Unidos.',
   'Head office': 'Oficina principal',
-  'Sub-offices': 'Oficinas secundarias',
-  'Pakistan': 'Pakistán',
   'Map of the United States showing nationwide coverage': 'Mapa de Estados Unidos que muestra nuestra cobertura nacional',
   'Tell us what’s taking up your team’s time': 'Cuéntanos qué le está quitando tiempo a tu equipo',
   'We’ll start with a conversation about where your billing stands today.': 'Empezaremos hablando de la situación actual de tu facturación.',
@@ -196,7 +194,7 @@ const spanish: Record<string, string> = {
   'Send inquiry': 'Enviar consulta',
   'Your message should now be open in your email app, ready to send. If nothing opened, write to': 'Tu mensaje debería estar abierto en tu aplicación de correo, listo para enviar. Si no se abrió nada, escribe a',
   'Serving practices across the USA': 'Atendemos consultorios de todo EE. UU.',
-  'We work with medical practices nationwide, with a head office in the USA and sub-offices in Barcelona and Pakistan.': 'Trabajamos con consultorios médicos de todo Estados Unidos. Nuestra oficina principal está en EE. UU. y tenemos oficinas secundarias en Barcelona y Pakistán.',
+  'We work with medical practices nationwide from our U.S. head office.': 'Trabajamos con consultorios médicos de todo Estados Unidos desde nuestra oficina principal en EE. UU.',
   'Let\'s talk about your practice': 'Hablemos de tu consultorio',
   'Tell us where you are and which payers you bill most.': 'Cuéntanos dónde estás y a qué pagadores facturas con más frecuencia.',
   'United States': 'Estados Unidos',
@@ -298,7 +296,6 @@ const spanish: Record<string, string> = {
   ', or leave a message on the contact page.': ', o dejar un mensaje en la página de contacto.',
   'Yes, we work with medical practices across the United States.': 'Sí, trabajamos con consultorios médicos de todo Estados Unidos.',
   'Our head office is in': 'Nuestra oficina principal está en',
-  ', with sub-offices in': ', con oficinas secundarias en',
   '. We work with medical practices across the United States.': '. Trabajamos con consultorios médicos de todo Estados Unidos.',
   'We support': 'Apoyamos a',
   '. If yours isn’t listed, ask us.': '. Si la tuya no aparece, consúltanos.',
@@ -316,7 +313,6 @@ const spanish: Record<string, string> = {
   'What practices usually want to know before they hand over any billing work.': 'Lo que los consultorios suelen querer saber antes de delegar tareas de facturación.',
   'Email': 'Correo electrónico',
   'Phone': 'Teléfono',
-  'Barcelona phone': 'Teléfono de Barcelona',
   'Hours': 'Horario',
   'Chat with': 'Chatear con',
   'Next step:': 'Próximo paso:',
@@ -332,7 +328,7 @@ const spanish: Record<string, string> = {
   'Talk with Veloline MD about coding, billing and denials at your practice.': 'Habla con Veloline MD sobre codificación, facturación y denegaciones en tu consultorio.',
   'Answers about cost, software, patient information and getting started with Veloline MD.': 'Respuestas sobre precios, software, información de pacientes y cómo empezar con Veloline MD.',
   'Veloline MD brings care and clarity to medical coding and revenue cycle work.': 'Veloline MD aporta atención y claridad a la codificación médica y al ciclo de ingresos.',
-  'Veloline MD supports medical practices across the United States, with offices in the USA, Barcelona, and Pakistan.': 'Veloline MD ayuda a consultorios médicos de todo Estados Unidos, con oficinas en EE. UU., Barcelona y Pakistán.',
+  'Veloline MD supports medical practices across the United States from its U.S. head office.': 'Veloline MD ayuda a consultorios médicos de todo Estados Unidos desde su oficina principal en EE. UU.',
 }
 
 type LocaleContextValue = {

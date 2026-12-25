@@ -49,8 +49,8 @@ function answer(input: string, language: Language, t: (text: string) => string):
   if (usStates.test(text)) return { text: t('Yes, we work with medical practices across the United States.'), actions: [{ label: 'See our locations', to: '/locations' }, contact] }
   if (has('state', 'where', 'location', 'office', 'area', 'estado', 'dónde', 'donde', 'ubicación', 'ubicacion', 'oficina', 'trabajan', 'trabaja')) {
     const response = language === 'es'
-      ? `Nuestra oficina principal está en ${site.location}, con oficinas secundarias en ${formatList(site.subOffices.map(t), language)}. Trabajamos con consultorios médicos de todo Estados Unidos.`
-      : `Our head office is in ${site.location}, with sub-offices in ${formatList(site.subOffices.map(t), language)}. We work with medical practices across the United States.`
+      ? `Nuestra oficina principal está en ${site.location}. Trabajamos con consultorios médicos de todo Estados Unidos.`
+      : `Our head office is in ${site.location}. We work with medical practices across the United States.`
     return { text: response, actions: [{ label: 'See our locations', to: '/locations' }, contact] }
   }
   if (has('denied', 'denial', 'reject', 'appeal', 'denegada', 'denegación', 'rechazada', 'apelación', 'apelacion')) return { text: t('Sorry, that’s frustrating. Which code is on the remittance? I can explain these three.'), actions: [...denials.map((item) => ({ label: item.code, ask: item.code })), { label: 'It’s another code', to: '/contact' }] }
