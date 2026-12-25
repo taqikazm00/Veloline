@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const config: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
+  agentRules: false,
   async headers() {
     return [
       {
@@ -17,8 +18,20 @@ const config: NextConfig = {
     ];
   },
   async redirects() {
-    // The page's address before the site became Veloline MD.
-    return [{ source: "/why-beeline/", destination: "/why-veloline/", permanent: true }];
+    // Addresses the previous velolinemd.com used.
+    const moved = {
+      "/locations/": "/contact/",
+      "/privacy/": "/privacy-policy/",
+      "/services/revenue-cycle-support/": "/services/",
+      "/services/credentialing-support/": "/services/credentialing-and-enrollment/",
+      "/services/documentation-guidance/": "/services/auditing-and-compliance/",
+      "/services/compliance-minded-review/": "/services/auditing-and-compliance/",
+    };
+    return Object.entries(moved).map(([source, destination]) => ({
+      source,
+      destination,
+      permanent: true,
+    }));
   },
   async rewrites() {
     // The sitemap addresses the old WordPress site and its plugins used.

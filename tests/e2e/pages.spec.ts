@@ -81,10 +81,19 @@ test("unknown addresses get the 404 page", async ({ page }) => {
   await expect(page.locator("h1")).toBeVisible();
 });
 
-test("the old address redirects, and robots and sitemaps are served", async ({ request }) => {
-  const old = await request.get("/why-beeline/", { maxRedirects: 0 });
-  expect(old.status()).toBe(308);
-  expect(old.headers().location).toBe("/why-veloline/");
+test("old addresses redirect, and robots and sitemaps are served", async ({ request }) => {
+  for (const [from, to] of [
+    ["/locations", "/contact/"],
+    ["/privacy", "/privacy-policy/"],
+    ["/services/revenue-cycle-support", "/services/"],
+    ["/services/credentialing-support", "/services/credentialing-and-enrollment/"],
+    ["/services/documentation-guidance", "/services/auditing-and-compliance/"],
+    ["/services/compliance-minded-review", "/services/auditing-and-compliance/"],
+  ]) {
+    const response = await request.get(from);
+    expect(response.status(), from).toBe(200);
+    expect(new URL(response.url()).pathname, from).toBe(to);
+  }
   expect(await (await request.get("/robots.txt")).text()).toContain(`${SITE_URL}/sitemap.xml`);
   expect(await (await request.get("/sitemap_index.xml")).text()).toContain("<urlset");
 });

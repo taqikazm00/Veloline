@@ -1,4 +1,8 @@
+import { existsSync } from "node:fs";
 import { defineConfig, devices } from "@playwright/test";
+
+// The tests compare against the same site address the build used.
+if (existsSync(".env")) process.loadEnvFile(".env");
 
 const port = 3200;
 

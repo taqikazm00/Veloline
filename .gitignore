@@ -1,10 +1,35 @@
-node_modules
-.next
-.env*
-!.env.example
-.data
+# Dependencies
+node_modules/
+
+# Builds
+.next/
+out/
 *.tsbuildinfo
 next-env.d.ts
-test-results
-playwright-report
-.vercel
+
+# Environment files and keys
+.env*
+!.env.example
+*.pem
+*.key
+
+# Local form submissions
+.data/
+
+# Tests
+coverage/
+test-results/
+playwright-report/
+
+# Deployment
+.vercel/
+
+# Logs, editors and system files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Working notes
+Tasks.md

@@ -1,4 +1,8 @@
-export const SITE_URL = "https://www.velolinemd.com";
+/** Used in canonical links, share images and the sitemap. No slash at the end. */
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.velolinemd.com").replace(
+  /\/+$/,
+  "",
+);
 export const SITE_NAME = "Veloline MD";
 
 /** The one place to change how people reach the practice. */
