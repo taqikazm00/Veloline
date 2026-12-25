@@ -46,7 +46,7 @@ export default function ContactPage() {
           <aside>
             <h2>{t('Prefer email?')}</h2>
             <a href={`mailto:${site.email}`}>{site.email}</a>
-            <p>{t('Please leave patient names and any other health information out of your message.')}</p>
+            <p>{t('Please leave patient names and any other Health-Related details out of your message.')}</p>
           </aside>
           {status === 'sent' || status === 'mail' ? (
             <div className="inquiry inquiry-done" role="status">

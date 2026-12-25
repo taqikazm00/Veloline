@@ -174,7 +174,7 @@ const spanish: Record<string, string> = {
   'Start with a conversation': 'Empecemos con una conversación',
   'Tell us a little about your practice and what you’d like to make easier.': 'Cuéntanos un poco sobre tu consultorio y qué te gustaría simplificar.',
   'Prefer email?': '¿Prefieres el correo electrónico?',
-  'Please leave patient names and any other health information out of your message.': 'No incluyas nombres de pacientes ni ningún otro dato de salud en tu mensaje.',
+  'Please leave patient names and any other Health-Related details out of your message.': 'No incluyas nombres de pacientes ni ningún otro dato relacionado con la salud en tu mensaje.',
   'Thank you. Your message is on its way.': 'Gracias. Tu mensaje está en camino.',
   'Finish in your email app': 'Termina en tu aplicación de correo',
   'We’ll reply to the email address you gave us.': 'Responderemos a la dirección de correo que nos indicaste.',
