@@ -73,5 +73,5 @@ unit tests, dependency audit, and browser tests in Chromium, Firefox and WebKit.
 
 ## Author
 
-Mujtaba Haider
+Mujtaba Haider, 
 Syed Muhammad Taqi Kazmi
