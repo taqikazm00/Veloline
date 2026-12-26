@@ -415,8 +415,8 @@ export default function HomePage() {
           <div>
             <h1 className="text-display">Medical billing that gets you paid.</h1>
             <p className="text-lead measure mt-6 text-muted">
-              A US medical billing company with a dedicated billing team, handling eligibility,
-              coding, claims, denials and A/R for your practice.
+              A medical billing company with a dedicated billing team, handling eligibility, coding,
+              claims, denials and A/R for your practice.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <ButtonLink href="/free-billing-audit/">Free consultation</ButtonLink>
