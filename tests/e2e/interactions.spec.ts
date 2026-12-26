@@ -19,10 +19,12 @@ test("desktop menus open, close with Escape and lead to pages", async ({ page })
   await expect(services).toHaveAttribute("aria-expanded", "false");
   await expect(services).toBeFocused();
   await page.keyboard.press("Enter");
-  await page
-    .locator(".nav-panel[data-open]")
-    .getByRole("link", { name: /Medical coding/ })
-    .click();
+  const panel = page.locator(".nav-panel[data-open]");
+  // A click that misses the moving panel makes Playwright scroll, and scrolling closes the menu.
+  await panel.evaluate((node) =>
+    Promise.all(node.getAnimations({ subtree: true }).map((animation) => animation.finished)),
+  );
+  await panel.getByRole("link", { name: /Medical coding/ }).click();
   await expect(page).toHaveURL(/\/services\/medical-coding\/$/);
   await expect(services).toHaveAttribute("aria-expanded", "false");
 });
