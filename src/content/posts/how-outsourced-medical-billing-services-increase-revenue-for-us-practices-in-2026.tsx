@@ -299,7 +299,7 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. We work the{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. We work the{" "}
         <Link href="/services/">whole revenue cycle or only the stages that are slipping</Link>,
         from eligibility checks to reporting. Start with the in-house versus outsourced comparison
         on <Link href="/why-veloline/">Why Veloline MD</Link> using your own numbers, then book a{" "}

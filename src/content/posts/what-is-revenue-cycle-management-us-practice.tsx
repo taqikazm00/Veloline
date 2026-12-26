@@ -307,10 +307,10 @@ export default function Body() {
       </p>
       <h2>How Veloline MD Supports Your Revenue Cycle</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team that works across the revenue
-        cycle, from eligibility verification and coding to denial management, A/R follow-up and
-        payment posting, and you can hand over all of it or only the stages that need help. To see
-        where your own cycle stands, start with a{" "}
+        Veloline MD is a medical billing company with a dedicated billing team that works across the
+        revenue cycle, from eligibility verification and coding to denial management, A/R follow-up
+        and payment posting, and you can hand over all of it or only the stages that need help. To
+        see where your own cycle stands, start with a{" "}
         <Link href="/free-billing-audit/">free consultation</Link>.
       </p>
     </>

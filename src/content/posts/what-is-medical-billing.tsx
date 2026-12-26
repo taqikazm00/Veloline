@@ -250,11 +250,11 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. It handles each step above, from
-        eligibility verification and coding to claims submission, payment posting, denial
-        management, A/R follow-up and reporting, and the <Link href="/services/">services</Link>{" "}
-        page shows each one. To see how your own billing is doing, start with a{" "}
-        <Link href="/free-billing-audit/">free consultation</Link>.
+        Veloline MD is a medical billing company with a dedicated billing team. It handles each step
+        above, from eligibility verification and coding to claims submission, payment posting,
+        denial management, A/R follow-up and reporting, and the{" "}
+        <Link href="/services/">services</Link> page shows each one. To see how your own billing is
+        doing, start with a <Link href="/free-billing-audit/">free consultation</Link>.
       </p>
     </>
   );

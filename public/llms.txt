@@ -1,6 +1,6 @@
 # Veloline MD
 
-> A US company with a dedicated billing team. Veloline MD handles medical billing and revenue cycle management for US medical practices, from eligibility checks to the last payment.
+> Veloline MD is a medical billing company with a dedicated billing team. It handles medical billing and revenue cycle management for US medical practices, from eligibility checks to the last payment.
 
 A practice can hand over the whole revenue cycle or only the stages that are slipping. Nothing on this site asks for patient information.
 

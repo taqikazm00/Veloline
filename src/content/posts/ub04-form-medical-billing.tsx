@@ -2230,8 +2230,8 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team that works with medical practices
-        and home health agencies. If you run an agency, our{" "}
+        Veloline MD is a medical billing company with a dedicated billing team that works with
+        medical practices and home health agencies. If you run an agency, our{" "}
         <Link href="/specialties/home-health-billing/">home health billing</Link> page sets out what
         we handle, from the Notice of Admission to denials. Practices that bill on the CMS-1500 can
         start with <Link href="/services/claims-submission/">claims submission</Link> and its tool,

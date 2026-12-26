@@ -308,7 +308,7 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. Our{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. Our{" "}
         <Link href="/services/ar-follow-up/">A/R follow-up</Link> work sorts your open claims by age
         and value, finds out why each one is unpaid, fixes what&apos;s stopping it, and follows it
         until it is paid or closed with a reason you can see. To see what&apos;s sitting in your own

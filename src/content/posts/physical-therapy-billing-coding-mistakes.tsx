@@ -349,10 +349,10 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team that bills for physical therapy
-        practices: units counted under the 8-minute rule, the GP, KX and CQ modifiers, plans of care
-        checked before claims go out, and denials worked to their cause. The{" "}
-        <Link href="/specialties/physical-therapy-billing/">physical therapy billing page</Link>{" "}
+        Veloline MD is a medical billing company with a dedicated billing team that bills for
+        physical therapy practices: units counted under the 8-minute rule, the GP, KX and CQ
+        modifiers, plans of care checked before claims go out, and denials worked to their cause.
+        The <Link href="/specialties/physical-therapy-billing/">physical therapy billing page</Link>{" "}
         sets out what we handle, and its tool, &quot;Count a session&apos;s units&quot;, works
         through any session. If you&apos;d like a second look at your own claims, book a{" "}
         <Link href="/free-billing-audit/">free consultation</Link>.

@@ -1170,7 +1170,7 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. Its{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. Its{" "}
         <Link href="/services/claims-submission/">claims submission service</Link> enters your
         charges, scrubs each CMS-1500 or 837P claim against payer edits and follows it to a
         decision; the page&apos;s tool, &quot;A claim&apos;s journey, stop by stop&quot;, shows

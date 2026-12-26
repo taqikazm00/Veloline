@@ -20,7 +20,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Medical Billing Company for US Practices | Veloline MD",
   description:
-    "Veloline MD is a US company with a dedicated billing team handling eligibility, coding, claims, denials and A/R follow-up for medical practices.",
+    "Veloline MD is a medical billing company with a dedicated billing team handling eligibility, coding, claims, denials and A/R follow-up for medical practices.",
   path: "/",
   ogUrl: false,
 });

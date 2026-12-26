@@ -45,8 +45,8 @@ export default function ServicesPage() {
                     claim, working denials and unpaid claims, and posting what is paid.
                   </p>
                   <p className="measure mt-4 text-muted">
-                    Veloline MD, a US company with a dedicated billing team, runs each stage for
-                    your practice and reports on all of it.
+                    Veloline MD, a medical billing company with a dedicated billing team, runs each
+                    stage for your practice and reports on all of it.
                   </p>
                   <div className="mt-9 flex flex-wrap gap-3">
                     <ButtonLink href="/free-billing-audit/">Free consultation</ButtonLink>

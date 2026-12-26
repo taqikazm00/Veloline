@@ -326,7 +326,7 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. Our{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. Our{" "}
         <Link href="/services/denial-management/">denial management</Link> work reads each
         denial&apos;s codes, corrects, resubmits or appeals the claim, and traces repeat denials
         back to the step that caused them. The page&apos;s tool, &quot;The denial decoder&quot;,

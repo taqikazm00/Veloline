@@ -408,12 +408,12 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team that bills for DME suppliers:
-        HCPCS codes and modifiers, orders and proof of delivery checked before each claim, rental
-        claims sent each month, and denials and open claims followed up by payer and age. The{" "}
-        <Link href="/specialties/dme-billing/">DME billing page</Link> sets out what we handle, and
-        its tool, &quot;Follow a capped rental&quot;, shows which modifier each rental month takes.
-        To talk through your own claims, book a{" "}
+        Veloline MD is a medical billing company with a dedicated billing team that bills for DME
+        suppliers: HCPCS codes and modifiers, orders and proof of delivery checked before each
+        claim, rental claims sent each month, and denials and open claims followed up by payer and
+        age. The <Link href="/specialties/dme-billing/">DME billing page</Link> sets out what we
+        handle, and its tool, &quot;Follow a capped rental&quot;, shows which modifier each rental
+        month takes. To talk through your own claims, book a{" "}
         <Link href="/free-billing-audit/">free consultation</Link>.
       </p>
     </>

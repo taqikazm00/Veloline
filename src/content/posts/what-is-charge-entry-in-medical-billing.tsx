@@ -286,9 +286,9 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. Charge entry is part of its{" "}
-        <Link href="/services/claims-submission/">claims submission service</Link>: charges are
-        matched to your schedule, entered with the patient&apos;s details and checked before the
+        Veloline MD is a medical billing company with a dedicated billing team. Charge entry is part
+        of its <Link href="/services/claims-submission/">claims submission service</Link>: charges
+        are matched to your schedule, entered with the patient&apos;s details and checked before the
         claim is built, and the page&apos;s tool, &quot;A claim&apos;s journey, stop by stop&quot;,
         follows a claim from there. Coding sits with its{" "}
         <Link href="/services/medical-coding/">medical coding service</Link>, and you can book a{" "}

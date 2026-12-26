@@ -411,9 +411,10 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. For behavioral health practices
-        it codes psychotherapy from the time and content in the clinician&apos;s notes, checks each
-        claim against payer edits before it goes out, and works the denials that come back. Our{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. For behavioral
+        health practices it codes psychotherapy from the time and content in the clinician&apos;s
+        notes, checks each claim against payer edits before it goes out, and works the denials that
+        come back. Our{" "}
         <Link href="/specialties/behavioral-health-billing/">behavioral health billing</Link> page
         has a tool to &quot;Find the psychotherapy code&quot; for a session. If you&apos;d like a
         second look at your therapy claims, start with a{" "}

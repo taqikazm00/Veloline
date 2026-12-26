@@ -35,9 +35,9 @@ export default function SpecialtiesPage() {
                     reasons its claims come back.
                   </p>
                   <p className="measure mt-4 text-muted">
-                    Veloline MD, a US company with a dedicated billing team, bills for each of the
-                    specialties below. Each page says what makes that specialty’s billing hard and
-                    what Veloline MD handles for it.
+                    Veloline MD, a medical billing company with a dedicated billing team, bills for
+                    each of the specialties below. Each page says what makes that specialty’s
+                    billing hard and what Veloline MD handles for it.
                   </p>
                   <div className="mt-9 flex flex-wrap gap-3">
                     <ButtonLink href="/free-billing-audit/">Free consultation</ButtonLink>

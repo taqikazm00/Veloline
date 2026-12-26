@@ -202,8 +202,8 @@ export default function Body() {
       </p>
       <h2>Benefits of Partnering with Veloline MD&apos;s Services</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team, and credentialing and enrollment
-        is one of its services. It covers the application to re-credentialing:
+        Veloline MD is a medical billing company with a dedicated billing team, and credentialing
+        and enrollment is one of its services. It covers the application to re-credentialing:
       </p>
       <ul className="list-bullet">
         <li value={1}>

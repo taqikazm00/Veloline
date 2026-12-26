@@ -71,8 +71,8 @@ export function SiteFooter() {
         <div className="max-w-sm">
           <Logo className="h-10 w-auto" />
           <p className="mt-5 text-muted">
-            Medical billing and revenue cycle management for US practices. A US company with a
-            dedicated billing team.
+            Medical billing and revenue cycle management for US practices, with a dedicated billing
+            team.
           </p>
           <ul className="mt-6 grid gap-3 text-[0.9375rem]">
             <li className="flex gap-2.5">
@@ -132,20 +132,9 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-line">
         <div className="mx-auto flex max-w-[72rem] flex-col gap-3 px-5 py-6 text-[0.875rem] text-muted sm:flex-row sm:items-center sm:justify-between md:px-8">
-          <div className="flex flex-col gap-1 sm:flex-row sm:gap-6">
-            <p>
-              © {new Date().getFullYear()} {SITE_NAME}
-            </p>
-            <p data-credit>
-              Website by{" "}
-              <a
-                href="https://gravixar.com"
-                className="text-text underline decoration-line underline-offset-4 transition-colors duration-150 hover:text-link-hover hover:decoration-brand"
-              >
-                Gravixar
-              </a>
-            </p>
-          </div>
+          <p>
+            © {new Date().getFullYear()} {SITE_NAME}
+          </p>
           <ul className="flex gap-6">
             <FooterLink href="/privacy-policy/">Privacy policy</FooterLink>
             <FooterLink href="/terms/">Terms</FooterLink>

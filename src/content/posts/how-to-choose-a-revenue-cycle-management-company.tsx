@@ -659,7 +659,7 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. In a{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. In a{" "}
         <Link href="/free-billing-audit/">free consultation</Link>, we&apos;ll answer these
         questions for your own practice, starting from your summary reports, with no patient
         information needed. You can hand over the whole revenue cycle, only the stages that are

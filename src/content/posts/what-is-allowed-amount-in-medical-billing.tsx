@@ -202,7 +202,7 @@ export default function Body() {
       </ul>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. Its{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. Its{" "}
         <Link href="/services/payment-posting/">payment posting service</Link> posts each ERA and
         EOB to its claim and compares what was paid with what your contract or fee schedule allows;
         the page&apos;s tool, &quot;A remittance, explained&quot;, walks through each line. To have

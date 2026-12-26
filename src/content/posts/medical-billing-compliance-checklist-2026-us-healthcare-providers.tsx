@@ -35,7 +35,7 @@ export const post: PostDetail = {
     },
     {
       q: "How can Veloline MD help with compliance?",
-      a: "Veloline MD is a US company with a dedicated billing team. Its auditing and compliance service reviews a sample of your claims against the documentation and payer and CMS rules, reports what it finds in plain words, and builds the corrections into your billing process.",
+      a: "Veloline MD is a medical billing company with a dedicated billing team. Its auditing and compliance service reviews a sample of your claims against the documentation and payer and CMS rules, reports what it finds in plain words, and builds the corrections into your billing process.",
     },
   ],
 };
@@ -405,9 +405,10 @@ export default function Body() {
       </p>
       <h3>How can Veloline MD help with compliance?</h3>
       <p>
-        Veloline MD is a US company with a dedicated billing team. Its auditing and compliance
-        service reviews a sample of your claims against the documentation and payer and CMS rules,
-        reports what it finds in plain words, and builds the corrections into your billing process.
+        Veloline MD is a medical billing company with a dedicated billing team. Its auditing and
+        compliance service reviews a sample of your claims against the documentation and payer and
+        CMS rules, reports what it finds in plain words, and builds the corrections into your
+        billing process.
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>

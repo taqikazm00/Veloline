@@ -370,7 +370,7 @@ export default function Body() {
       </p>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team, and{" "}
+        Veloline MD is a medical billing company with a dedicated billing team, and{" "}
         <Link href="/specialties/behavioral-health-billing/">behavioral health billing</Link> is one
         of the specialties it handles: benefits checked before the first session, psychotherapy
         coded from the documented time, claims sent to the company that processes them, and{" "}

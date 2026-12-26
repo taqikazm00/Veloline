@@ -47,7 +47,7 @@ export const post: PostDetail = {
     },
     {
       q: "Why choose Veloline MD for internal medicine billing?",
-      a: "Veloline MD is a US company with a dedicated billing team that handles coding, claims, denial management and A/R follow-up for internal medicine practices.",
+      a: "Veloline MD is a medical billing company with a dedicated billing team that handles coding, claims, denial management and A/R follow-up for internal medicine practices.",
     },
   ],
 };
@@ -321,9 +321,9 @@ export default function Body() {
       </p>
       <h2>How Veloline MD Supports Internal Medicine Practices</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. For internal medicine practices
-        it handles insurance verification, medical coding, claims submission, payment posting,
-        denial management, A/R follow-up, credentialing support and reporting. The{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. For internal
+        medicine practices it handles insurance verification, medical coding, claims submission,
+        payment posting, denial management, A/R follow-up, credentialing support and reporting. The{" "}
         <Link href="/specialties/internal-medicine-billing/">internal medicine billing</Link> page
         covers how. If you&apos;d like a second look at your claims first, start with a{" "}
         <Link href="/free-billing-audit/">free consultation</Link>.
@@ -371,8 +371,8 @@ export default function Body() {
       <p>Most clean claims are processed within 14–30 days, depending on the insurance payer.</p>
       <h3>Why choose Veloline MD for internal medicine billing?</h3>
       <p>
-        Veloline MD is a US company with a dedicated billing team that handles coding, claims,
-        denial management and A/R follow-up for internal medicine practices.
+        Veloline MD is a medical billing company with a dedicated billing team that handles coding,
+        claims, denial management and A/R follow-up for internal medicine practices.
       </p>
     </>
   );

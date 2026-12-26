@@ -391,7 +391,7 @@ export default function Body() {
       </ol>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. Our{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. Our{" "}
         <Link href="/services/reporting-and-analytics/">reporting and analytics</Link> work breaks
         your revenue down by payer, provider and service and compares payments with what you should
         have been paid, which is where a fee schedule change shows up first. The page&apos;s tool,

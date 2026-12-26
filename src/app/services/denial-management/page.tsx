@@ -38,7 +38,7 @@ const denied = {
 const questions = [
   {
     q: "Does Veloline MD offer denial management for medical practices?",
-    a: "Yes. Veloline MD is a US company with a dedicated billing team, and denial management is one of its services for medical practices. We read the remittance and the denial codes to find the real cause, correct and resubmit the claim or appeal it, and follow it with the payer until it is paid or closed with a reason. Repeat denials are traced back to the step that caused them.",
+    a: "Yes. Veloline MD is a medical billing company with a dedicated billing team, and denial management is one of its services for medical practices. We read the remittance and the denial codes to find the real cause, correct and resubmit the claim or appeal it, and follow it with the payer until it is paid or closed with a reason. Repeat denials are traced back to the step that caused them.",
   },
   {
     q: "What is the difference between a rejected claim and a denied claim?",

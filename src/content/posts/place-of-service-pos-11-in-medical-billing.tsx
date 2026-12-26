@@ -212,7 +212,7 @@ export default function Body() {
       </ul>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team. Its{" "}
+        Veloline MD is a medical billing company with a dedicated billing team. Its{" "}
         <Link href="/services/claims-submission/">claims submission service</Link> checks place of
         service along with codes, modifiers and provider details when it scrubs each claim; the
         page&apos;s tool, &quot;A claim&apos;s journey, stop by stop&quot;, shows where a claim can

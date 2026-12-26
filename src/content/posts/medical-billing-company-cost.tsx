@@ -470,12 +470,13 @@ export default function Body() {
       </ol>
       <h2>Where Veloline MD fits</h2>
       <p>
-        Veloline MD is a US company with a dedicated billing team that handles eligibility, coding,
-        claims, denials, A/R follow-up, payment posting, credentialing, audits and reporting. Our{" "}
-        <Link href="/services/claims-submission/">claims submission</Link> page shows each stop a
-        claim makes on its way to the payer. We don&apos;t publish a price list: a quote for your
-        practice comes from the <Link href="/free-billing-audit/">free consultation</Link>, where we
-        look at your volume, payers and what you need covered.
+        Veloline MD is a medical billing company with a dedicated billing team that handles
+        eligibility, coding, claims, denials, A/R follow-up, payment posting, credentialing, audits
+        and reporting. Our <Link href="/services/claims-submission/">claims submission</Link> page
+        shows each stop a claim makes on its way to the payer. We don&apos;t publish a price list: a
+        quote for your practice comes from the{" "}
+        <Link href="/free-billing-audit/">free consultation</Link>, where we look at your volume,
+        payers and what you need covered.
       </p>
       <h2>Frequently Asked Questions</h2>
       <h3>What percentage do medical billing companies take?</h3>
